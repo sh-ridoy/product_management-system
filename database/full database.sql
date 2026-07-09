@@ -18,7 +18,7 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `doccure`
+-- Database: `product_management_system`
 --
 
 -- --------------------------------------------------------
@@ -452,12 +452,12 @@ CREATE TABLE `settings` (
 --
 
 INSERT INTO `settings` (`id`, `name`, `val`, `created_at`, `updated_at`, `group`) VALUES
-(1, 'app_name', 'Doccure', '2021-06-16 11:13:13', '2021-06-16 11:13:13', 'default'),
-(2, 'app_currency', 'GH₵', '2021-06-16 11:13:14', '2021-06-18 23:36:46', 'default'),
-(3, 'logo', 'logos/njXfPoiZPcZ2XE3ukZRYwxBQMUC3DCymH3Ou2Rkx.png', '2021-06-16 11:13:14', '2021-06-16 11:13:14', 'default'),
-(4, 'favicon', 'logos/baC778qfdqceYq9PsvJ7zSQuJznpnjrfBkKBBVil.png', '2021-06-16 11:13:14', '2021-06-16 11:13:14', 'default'),
-(5, 'from_email', 'admin@doccure.com', '2021-06-16 11:13:14', '2021-06-16 11:13:14', 'default'),
-(6, 'from_name', 'Doccure', '2021-06-16 11:13:14', '2021-06-16 11:13:14', 'default');
+(1, 'app_name', 'Product Management System', '2021-06-16 11:13:13', '2021-06-16 11:13:13', 'default'),
+(2, 'app_currency', 'tk', '2021-06-16 11:13:14', '2021-06-18 23:36:46', 'default'),
+(3, 'logo', '', '2021-06-16 11:13:14', '2021-06-16 11:13:14', 'default'),
+(4, 'favicon', '', '2021-06-16 11:13:14', '2021-06-16 11:13:14', 'default'),
+(5, 'from_email', 'admin@productms.com', '2021-06-16 11:13:14', '2021-06-16 11:13:14', 'default'),
+(6, 'from_name', 'Product Management System', '2021-06-16 11:13:14', '2021-06-16 11:13:14', 'default');
 
 -- --------------------------------------------------------
 
